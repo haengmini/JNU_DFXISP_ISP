@@ -8,7 +8,8 @@ Vitis Unified IDE 2024.1의 HLS 컴포넌트를 사용해 `NormalISP`를 RTL IP(
 ```text
 JNU_DFXISP_ISP/
 ├── docs/
-│   └── ch1_ISP.pdf             # 1장 튜토리얼 문서 (PDF)
+│   ├── ch1_ISP.pdf             # 1장 튜토리얼 문서 (문서형 PDF)
+│   └── ch1_ISP_slides.pdf      # 1장 튜토리얼 슬라이드 (슬라이드형 PDF)
 ├── NormalISP/
 │   ├── NormalISP.hpp           # 일반 조도용 ISP RM 인터페이스 헤더
 │   └── NormalISP.cpp           # 일반 조도용 ISP RM HLS C++ 소스
@@ -17,7 +18,9 @@ JNU_DFXISP_ISP/
 
 ## 시작하기
 
-1. [docs/ch1_ISP.pdf](docs/ch1_ISP.pdf)를 열고 절차를 따라 진행합니다.
+1. 아래 두 가지 형식 중 편한 문서를 선택해 절차를 따라 진행합니다.
+   - **문서형(Word 기반) PDF:** [docs/ch1_ISP.pdf](docs/ch1_ISP.pdf)
+   - **슬라이드형(PPTX 기반) PDF:** [docs/ch1_ISP_slides.pdf](docs/ch1_ISP_slides.pdf)
 2. 터미널에서 아래 명령으로 워크스페이스를 엽니다.
 
 ```bash
